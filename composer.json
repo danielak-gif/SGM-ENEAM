@@ -15,7 +15,7 @@
         "league/flysystem-aws-s3-v3": "^3.0",
         "smalot/pdfparser": "^2.14"
     },
-    "require-dev": [],
+    "require-dev": {},
     "autoload": {
         "psr-4": {
             "App\\": "app/",
